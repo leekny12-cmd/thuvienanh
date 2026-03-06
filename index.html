@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư Viện Prompt</title>
+    <link rel="icon" href="https://cdn.hstatic.net/files/1000381168/file/logo-haiart.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playwrite+AU+SA:wght@100..400&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+<!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Thư Viện Prompt</h1>
+        <p class="header-subtitle">Khám phá và sao chép các prompt thịnh hành để tạo ra những bức ảnh ấn tượng</p>
+        <p>Sao chép prompt sau đó vào App AI HaiART <a href="https://aistudio.google.com/apps/drive/1q-ncH50TcIAbj96CMOo6ZA5T9OeBI6N3?showPreview=true&amp;showAssistant=true" target="_blank"><span class="accent-text">tại đây</span></a> chọn tạo hình ảnh bằng Imagen, upload ảnh mặt cá nhân và chép prompt để tạo ảnh.</p>
+    </header>
+
+    <!-- Modal hiển thị QR -->
+    <div id="coffeeModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img src="./img/cafe/qrcode.jpg" alt="QR Mời Cà Phê">
+        </div>
+    </div>
+
+
+    <div class="app-container">
+        <nav id="tabs">
+        <button class="active" data-tab="nam">Nam</button>
+        <button data-tab="nu">Nữ</button>
+        <button data-tab="couple">Couple</button>
+        <button data-tab="betrai">Bé Trai</button>
+        <button data-tab="begai">Bé Gái</button>
+        <button data-tab="mebau">Mẹ Bầu</button>
+        <button data-tab="khac">Prompt Khác</button>
+    </nav>
+
+    <nav id="page-size-tabs-top" class="tab-group" style="margin-top:10px">
+            <button id="btn-reset-top">Quay lại</button>
+            <nav id="pagination-top" class="tab-group" style="margin-top:20px"></nav>
+            <button data-size="all">Tất cả</button>
+    </nav>
+    <!-- <nav id="pagination-top" class="tab-group" style="margin-top:20px"></nav> -->
+
+    <section id="content" class="grid"></section>
+
+    
+    <div class="pagination-wrapper">
+        <nav id="page-size-tabs" class="tab-group" style="margin-top:10px">
+            <button id="btn-reset">Quay lại</button>
+            <nav id="pagination-bottom" class="tab-group" style="margin-top:20px"></nav>
+            <button data-size="all">Tất cả</button>
+        </nav>
+    
+        <!-- <nav id="pagination-bottom" class="tab-group" style="margin-top:20px"></nav> -->
+        
+    </div>
+    
+    <!-- PHÂN KIỂU HIỂN THỊ SỐ LƯỢNG -->
+    <div class="footer_margintop"></div>
+    
+    <!-- PHÂN SỐ TRANG -->
+    <!-- JS -->
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p>Thư viện prompt được phát triển bởi <button class="author-name-button">HaiArt</button> | © 2025</p>
+            <button class="donate-button">Mời cà phê ☕
+            </button>
+            <button id="scrollTopBtn" title="Lên đầu trang">⬆</button>
+        </div>
+    </footer>
+    <script src="./js/prompt.js"></script>
+    <script src="./js/phantrang.js"></script>
+    <script src="./js/scroll.js"></script>
+
+</body>
+
+</html>
